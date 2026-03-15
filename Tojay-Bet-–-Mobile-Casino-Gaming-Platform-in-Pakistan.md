@@ -1,4 +1,4 @@
-[text](https://tojaybet.co/) is an all-in-one mobile gaming platform designed for players who want casino entertainment, card games, and arcade experiences in one convenient application. Built with mobile users in mind, the platform allows players to access multiple game categories, bonuses, and rewards directly from their smartphones with a simple and user-friendly interface.
+[Tojay bet](https://tojaybet.co/) is an all-in-one mobile gaming platform designed for players who want casino entertainment, card games, and arcade experiences in one convenient application. Built with mobile users in mind, the platform allows players to access multiple game categories, bonuses, and rewards directly from their smartphones with a simple and user-friendly interface.
 
 The Tojay Bet platform combines popular games such as Teen Patti, Andar Bahar, Aviator, Ludo Quick, slot machines, and live casino tables into a single app, making it a complete gaming hub for online players in Pakistan.
 
